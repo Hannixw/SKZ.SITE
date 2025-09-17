@@ -1,0 +1,80 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos Globais */
+body {
+    color: rgb(90, 6, 23);
+    text-align: center;
+    background: linear-gradient(to right, rgb(219, 176, 176), rgb(204, 204, 240));
+    margin: 20px 100px 15px 10px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+/* Babyyyy(Main) */
+.baby {
+    background-color: white;
+    border-radius: 10px;
+    max-width: 950px;
+    margin: 0 auto;
+    line-height: 1.8;
+    letter-spacing: 1.6;
+    padding: 20px;
+}
+
+header h2 {
+    font-size: 1.0rem;
+    margin-top: -10px;
+}
+
+section img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: -10px;
+}
+
+section img + p {
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+main {
+    text-align: left;
+}
+
+main h2 {
+    font-size: 1.6rem;
+    border-left: 5px solid rgb(229, 28, 135);
+    margin: 20px 20px 20px 0px;
+    padding-left: 10px;
+}
+
+.enredo {
+    margin-bottom: 15px;
+    margin: 40px;
+    font-size: 1.16wox;
+}
+
+.citação {
+    width: 600px;
+    padding: 15px;
+    margin: 80px;
+    margin-bottom: 20px;
+    border-left: 5px solid rgb(83, 54, 243);
+    border-radius: 10px;
+}
+
+.citação blockquote {
+    font-size: 1.1rem;
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.mouse {
+    text-align: left;
+}
